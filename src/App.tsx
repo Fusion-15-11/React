@@ -1,14 +1,10 @@
-import {LoginPage} from "./pages/auth/LoginPage";
+import { AppRoutes } from "./routes/AppRoutes"
+
+
 
 function App() {
   initialState:
-  return(
-    <div className='flex items-center'>
-
-      <h1 className='text-4x1 font-bold text-blue-600'>Olá Mundo!!</h1>
-      <LoginPage/>
-    </div>
-  )
+  return <AppRoutes />
 }
 
 export default App

@@ -1,0 +1,67 @@
+dar git init
+
+criar o projeto com o vite, com o comando: npm create vite@latest front --template react-ts
+
+npm install tailwindcss @tailwindcss/vite - Tailwindcss serve para estilização do projeto
+
+npm i axios react-router-dom
+
+adicionar a dependecia import tailwindcss from '@tailwindcss/vite' e o plugin tailwindcss() embaixo do react()
+
+limpar o index.css e importar a biblioteca @import "tailwindcss"
+
+teste o código com npm run dev
+
+limpar arquivos do seu projeto a pasta assets, deixar vazia e remover app.css
+
+fazer um git remote 
+
+Pastas: 
+
+- Component: São componentes que posso usar em qualquer página, um botão, uma label, uma tag
+- Hooks: Gancho
+- Layouts: Seria meio que uma footer, header padrão de uma página, caso queira reutilizar
+- Pages: Onde ficam as páginas completas, com um grupo de componentes
+- Routes: Centralizar as rotas
+- Services: 
+- Types: 
+
+em pages crie as pastas:
+
+- auth
+- categories
+- files
+- dashboard
+
+em auth crie op arquivo
+
+- LoginPage.tsx: Aqui onde se implementa a regra, ou seja, a interface
+
+sempre que importar um componente, ele tem que vim como chaves e tem que ser o nome do arquivo
+
+criar os meus arquivos pro categoriespage, filespage e dashboardpage, e mudar o nome da function
+e no src criar o UnauthorizedPage
+
+1 - git add .
+2 - git commit -m "feat/versão inicial"
+3 - git branch -M main
+4 - git push origin main
+
+criar as rotas, na pasta routes
+
+- AppRoutes
+- PrivateRoutes
+- PublicRoutes
+- Protect Routes
+
+mexer na rota publica
+
+e depois na approutes
+
+em seguinda mexer na protecteRoutes
+- Fazer o type
+- Fazer a interface
+- Passar os parâmetros na função de children e allowed do tipo Interface
+
+
+
